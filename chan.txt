@@ -73,3 +73,4 @@ zingnews.vn###Zingnews_SiteHeader
 zingnews.vn##.znews-sheader
 ##div#box-ad
 ##div#ads_xuyen_trang_bottom
+##div#ads-flyicon
