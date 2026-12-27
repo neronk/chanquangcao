@@ -71,3 +71,5 @@ xoilac9.org###div[id^="modalasd"]
 tuoitre.vn###LeaderBoardTop
 zingnews.vn###Zingnews_SiteHeader
 zingnews.vn##.znews-sheader
+##div#box-ad
+##div#ads_xuyen_trang_bottom
